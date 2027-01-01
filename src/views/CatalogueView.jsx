@@ -53,7 +53,7 @@ export default function CatalogueView() {
 
           <div className="grid grid-cols-3 gap-3 shrink-0">
             <div className={`rounded-xl border px-4 py-3 text-center ${isDark ? 'bg-slate-950/70 border-slate-800' : 'bg-slate-50 border-slate-200'}`}>
-              <div className="text-lg sm:text-xl font-extrabold text-cyan-400">±0.1mm</div>
+              <div className="text-lg sm:text-xl font-extrabold text-cyan-400">±0.5mm</div>
               <div className={`text-[11px] mt-0.5 ${isDark ? 'text-slate-400' : 'text-slate-500'}`}>Tolerance</div>
             </div>
             <div className={`rounded-xl border px-4 py-3 text-center ${isDark ? 'bg-slate-950/70 border-slate-800' : 'bg-slate-50 border-slate-200'}`}>

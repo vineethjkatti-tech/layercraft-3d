@@ -60,7 +60,7 @@ export default function CustomStlView() {
           Order Custom 3D Printed Parts
         </h1>
         <p className={`text-xs sm:text-sm ${isDark ? 'text-slate-400' : 'text-slate-600'}`}>
-          Upload your &apos;.stl&apos; file (we accept only .stl to protect the customer parametric data), dimensions and estimated weight are automatically calculated.
+          Upload your &apos;.stl&apos; file (we accept only .stl to protect the customer's parametric data), dimensions and estimated weight are automatically calculated.
         </p>
       </div>
 
