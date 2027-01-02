@@ -105,16 +105,16 @@ export default function CustomStlView() {
             <div className="space-y-3">
               <StlViewer mesh={stlMesh} isDark={isDark} />
               <div className="flex flex-wrap gap-2 text-[11px] font-medium">
-                <span className={`px-2.5 py-1 rounded-lg border ${isDark ? 'border-slate-700 bg-slate-900 text-slate-300' : 'border-slate-300 bg-white text-slate-700'}`}>
+                <span className={`px-2.5 py-1 rounded-lg border micro-label ${isDark ? 'border-slate-700 bg-slate-900 text-slate-300' : 'border-slate-300 bg-white text-slate-700'}`}>
                   X: {stlMesh.dims.x} mm
                 </span>
-                <span className={`px-2.5 py-1 rounded-lg border ${isDark ? 'border-slate-700 bg-slate-900 text-slate-300' : 'border-slate-300 bg-white text-slate-700'}`}>
+                <span className={`px-2.5 py-1 rounded-lg border micro-label ${isDark ? 'border-slate-700 bg-slate-900 text-slate-300' : 'border-slate-300 bg-white text-slate-700'}`}>
                   Y: {stlMesh.dims.y} mm
                 </span>
-                <span className={`px-2.5 py-1 rounded-lg border ${isDark ? 'border-slate-700 bg-slate-900 text-slate-300' : 'border-slate-300 bg-white text-slate-700'}`}>
+                <span className={`px-2.5 py-1 rounded-lg border micro-label ${isDark ? 'border-slate-700 bg-slate-900 text-slate-300' : 'border-slate-300 bg-white text-slate-700'}`}>
                   Z: {stlMesh.dims.z} mm
                 </span>
-                <span className={`px-2.5 py-1 rounded-lg border ${isDark ? 'border-slate-700 bg-slate-900 text-slate-300' : 'border-slate-300 bg-white text-slate-700'}`}>
+                <span className={`px-2.5 py-1 rounded-lg border micro-label ${isDark ? 'border-slate-700 bg-slate-900 text-slate-300' : 'border-slate-300 bg-white text-slate-700'}`}>
                   Volume: {stlMesh.volumeCm3} cm³
                 </span>
               </div>
@@ -176,7 +176,7 @@ export default function CustomStlView() {
                   className={`w-full rounded-xl border px-3.5 py-2 text-sm outline-none focus:ring-2 focus:ring-cyan-500 ${inputCls}`}
                 >
                   {LAYER_RESOLUTIONS.map((resolution) => (
-                    <option key={resolution} value={resolution}>
+                    <option key={resolution} value={resolution} className="micro-label">
                       {resolution}
                     </option>
                   ))}
@@ -236,9 +236,15 @@ export default function CustomStlView() {
               <h3 className="text-xs font-bold uppercase tracking-wider text-amber-400">
                 Instant Estimate
               </h3>
-              <span className={`text-[11px] font-medium ${isDark ? 'text-slate-400' : 'text-slate-500'}`}>
-                {stlMesh ? `${stlMesh.volumeCm3} cm³` : 'Awaiting .stl'}
-              </span>
+              {stlMesh ? (
+                <span className={`text-[11px] font-medium micro-label ${isDark ? 'text-slate-400' : 'text-slate-500'}`}>
+                  {stlMesh.volumeCm3} cm³
+                </span>
+              ) : (
+                <span className={`text-[11px] font-medium ${isDark ? 'text-slate-400' : 'text-slate-500'}`}>
+                  Awaiting .stl
+                </span>
+              )}
             </div>
 
             <div className="grid grid-cols-2 gap-3 text-sm">

@@ -172,7 +172,7 @@ export default function ProductDetailView() {
               <span className="text-xs font-bold uppercase tracking-wider text-cyan-400">
                 {getCategoryLabel(selectedProduct.category)}
               </span>
-              <span className="px-2.5 py-0.5 rounded-full text-[11px] font-semibold border border-emerald-500/40 bg-emerald-500/10 text-emerald-400">
+              <span className="px-2.5 py-0.5 rounded-full micro-label text-[11px] border border-emerald-500/40 bg-emerald-500/10 text-emerald-400">
                 {(selectedProduct.stock || 'In Stock').toUpperCase()} ({selectedProduct.openingStock ?? 30})
               </span>
             </div>
@@ -264,7 +264,7 @@ export default function ProductDetailView() {
               <div className={`text-[11px] font-medium mb-1 ${isDark ? 'text-slate-400' : 'text-slate-500'}`}>
                 Dimensions
               </div>
-              <div className="text-sm font-bold">{selectedProduct.dimensions || '54 × 48 × 38 mm'}</div>
+              <div className="text-sm font-bold micro-label">{selectedProduct.dimensions || '54 × 48 × 38 mm'}</div>
             </div>
 
             {/* Quantity Stepper + Gradient Add to Cart */}

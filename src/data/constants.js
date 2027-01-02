@@ -165,4 +165,14 @@ export const THEMES = [
     nav: 'bg-[#101736]/90 border-indigo-900/60',
     surface: 'bg-[#101736]/80 border-indigo-900/60',
   },
+  {
+    id: 'lavender',
+    label: 'Lavender Dawn',
+    swatch: 'from-lavender via-lavender-grey to-ocean-mist',
+    isDark: false,
+    bg: 'bg-lavender text-slate-900',
+    header: 'bg-lavender/90 border-lavender-grey',
+    nav: 'bg-lavender/80 border-lavender-grey',
+    surface: 'bg-lavender/70 border-lavender-grey',
+  },
 ];

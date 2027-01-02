@@ -21,7 +21,7 @@ export default function AboutView() {
 
       <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
         <div className={`rounded-xl border p-4 space-y-1.5 ${isDark ? 'bg-slate-950/60 border-slate-800' : 'bg-slate-50 border-slate-200'}`}>
-          <div className="text-cyan-400 font-bold text-sm">±0.1mm Tolerance</div>
+          <div className="text-cyan-400 font-bold text-sm micro-label">±0.1mm Tolerance</div>
           <p className={`text-xs leading-relaxed ${isDark ? 'text-slate-400' : 'text-slate-600'}`}>
             Calibrated industrial FDM printers with strict dimensional inspection before every dispatch.
           </p>

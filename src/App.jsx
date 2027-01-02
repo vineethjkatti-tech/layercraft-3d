@@ -11,34 +11,64 @@ import ProductDetailView from './views/ProductDetailView.jsx';
 import CustomStlView from './views/CustomStlView.jsx';
 import LoginView from './views/LoginView.jsx';
 import AdminView from './views/AdminView.jsx';
+import Ferrofluid from './components/ui/Ferrofluid.jsx';
 
 function AppShell() {
   const { activeTheme, activeView, selectedProduct } = useShop();
 
   return (
-    <div className={`min-h-screen flex flex-col transition-colors ${activeTheme.bg}`}>
-      <Header />
-      <NavBar />
+    <div className={`relative min-h-screen flex flex-col transition-colors ${activeTheme.bg}`}>
+      <div
+        className="pointer-events-none fixed inset-0 z-0 overflow-hidden"
+        aria-hidden="true"
+      >
+        <Ferrofluid
+          colors={['#ffffff', '#ffffff', '#ffffff']}
+          spikeHeight={1}
+          sharpness={2.5}
+          tilt={48}
+          magnets={2}
+          mouseInteraction
+          clickPulse
+          brightness={1}
+          scale={1.6}
+          turbulence={1}
+          fluidity={0.5}
+          speed={0.5}
+          magnetism={1}
+          variation={0}
+          flowDirection="down"
+          mouseStrength={1}
+          mouseRadius={0.22}
+          intro
+          lightMode={false}
+        />
+      </div>
 
-      <main className="flex-1 max-w-7xl w-full mx-auto px-4 py-6">
-        <Toast />
+      <div className="relative z-10 flex flex-1 flex-col">
+        <Header />
+        <NavBar />
 
-        {activeView === 'about' && <AboutView />}
+        <main className="flex-1 max-w-7xl w-full mx-auto px-4 py-6">
+          <Toast />
 
-        {activeView === 'contact' && <ContactView />}
+          {activeView === 'about' && <AboutView />}
 
-        {activeView === 'catalogue' && !selectedProduct && <CatalogueView />}
+          {activeView === 'contact' && <ContactView />}
 
-        {activeView === 'catalogue' && selectedProduct && <ProductDetailView />}
+          {activeView === 'catalogue' && !selectedProduct && <CatalogueView />}
 
-        {activeView === 'custom' && <CustomStlView />}
+          {activeView === 'catalogue' && selectedProduct && <ProductDetailView />}
 
-        {activeView === 'login' && <LoginView />}
+          {activeView === 'custom' && <CustomStlView />}
 
-        {activeView === 'admin' && <AdminView />}
-      </main>
+          {activeView === 'login' && <LoginView />}
 
-      <CartDrawer />
+          {activeView === 'admin' && <AdminView />}
+        </main>
+
+        <CartDrawer />
+      </div>
     </div>
   );
 }

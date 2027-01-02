@@ -26,7 +26,7 @@ npm test         # run Vitest unit tests
 - **Cart drawer** — quantity controls, item removal, subtotal, and demo order placement.
 - **Customer accounts** — local signup/login with captcha, profile editing, and shipping address book.
 - **Admin console** — editable pricing matrix (shipping, electricity, wastage, markup, material costs/speeds, infill time factors) and catalogue product manager (add/delete products, photos, video/YouTube links, material variants, colours, price adjustments, stock).
-- **Themes** — four built-in themes (Cyan Dark, Light Slate, Warm Dark, Royal Indigo).
+- **Themes** — five built-in themes (Cyan Dark, Light Slate, Warm Dark, Royal Indigo, Lavender Dawn).
 
 ## Project structure
 
